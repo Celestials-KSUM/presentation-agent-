@@ -1,0 +1,14 @@
+{
+  "name": "2slides-pitch-deck-agent",
+  "version": "1.0.0",
+  "description": "AI Agent for generating presentations via 2slides API",
+  "main": "pitch-deck-agent.js",
+  "scripts": {
+    "start": "node pitch-deck-agent.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0"
+  },
+  "type": "module"
+}
